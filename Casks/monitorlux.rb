@@ -1,6 +1,6 @@
 cask "monitorlux" do
-  version "2.0.0"
-  sha256 "f7672dd0b36ec4282e80bbd732c6b39de7815776fe3222b4dae16a1a03346c36"
+  version "2.0.1"
+  sha256 "dcf43384f5638ca61f8014cdf3c0b1dc747e4e2c8f05d0783c126ee6006a7762"
 
   url "https://github.com/go1f/monitorlux/releases/download/v#{version}/MonitorLux-v#{version}-arm64.zip"
   name "MonitorLux"
