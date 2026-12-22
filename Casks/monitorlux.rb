@@ -1,6 +1,6 @@
 cask "monitorlux" do
-  version "2.0.2"
-  sha256 "207721e6870ff461998690c9451b96b6a8381a7312aa6ca7d846cd0543a8324b"
+  version "2.1.0"
+  sha256 "74e3213e0b71d2a2b4c38519f536115d6acde5074ff2df3b695e768e3864232b"
 
   url "https://github.com/go1f/monitorlux/releases/download/v#{version}/MonitorLux-v#{version}-arm64.zip"
   name "MonitorLux"
@@ -27,9 +27,10 @@ cask "monitorlux" do
     If macOS warns on first launch, clear the quarantine flag once:
       xattr -cr /Applications/MonitorLux.app
 
-    To enable keyboard brightness (F1/F2) and smart external audio keys (F10/F11/F12),
-    grant Accessibility permission in:
-      System Settings → Privacy & Security → Accessibility
+    To unlock native macOS volume HUD, Control Center slider & F10/F11/F12
+    WITHOUT granting Accessibility / System Protection Override, click "Enable"
+    in MonitorLux or run:
+      monitorlux audio-driver install
 
     Both the macOS app (/Applications/MonitorLux.app) and CLI (`monitorlux`) are installed!
     Try: `monitorlux status --json` or `monitorlux doctor`
