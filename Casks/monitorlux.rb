@@ -8,17 +8,10 @@ cask "monitorlux" do
   homepage "https://github.com/go1f/monitorlux"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "MonitorLux.app"
   binary "#{appdir}/MonitorLux.app/Contents/Resources/bin/monitorlux", target: "monitorlux"
-
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args:         ["-dr", "com.apple.quarantine", "#{appdir}/MonitorLux.app"],
-                   must_succeed: false,
-                   sudo:         false
-  end
 
   uninstall quit:      "io.github.go1f.monitorlux",
             launchctl: "io.github.go1f.monitorlux-display-control"
@@ -31,6 +24,9 @@ cask "monitorlux" do
 
   caveats <<~EOS
     MonitorLux is open-source (MIT) and ad-hoc signed.
+    If macOS warns on first launch, clear the quarantine flag once:
+      xattr -cr /Applications/MonitorLux.app
+
     To enable keyboard brightness (F1/F2) and smart external audio keys (F10/F11/F12),
     grant Accessibility permission in:
       System Settings → Privacy & Security → Accessibility

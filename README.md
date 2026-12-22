@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Official Homebrew Tap for [MonitorLux](https://github.com/go1f/monitorlux) and other tools by `go1f`.
+Official Homebrew Tap for [MonitorLux](https://github.com/go1f/monitorlux) and other macOS utilities by `go1f`.
 
 ## Install MonitorLux (App + CLI)
 
@@ -8,6 +8,9 @@ Works **both with and without `--cask`**:
 
 ```bash
 brew tap go1f/tap
+# On Homebrew 7+, trust the third-party tap once:
+brew trust go1f/tap
+
 brew install go1f/tap/monitorlux
 # or explicitly:
 brew install --cask go1f/tap/monitorlux
