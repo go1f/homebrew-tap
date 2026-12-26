@@ -21,3 +21,17 @@ brew install --cask go1f/tap/monitorlux
 ```bash
 brew install go1f/tap/monitorlux-cli
 ```
+
+## Install Mokuku（墨咕）
+
+Hand-drawn macOS desktop companion for posture awareness and task thread recall.
+
+```bash
+brew tap go1f/tap
+# On Homebrew 7+, trust the third-party tap once:
+brew trust go1f/tap
+
+brew install go1f/tap/mokuku
+# or explicitly:
+brew install --cask go1f/tap/mokuku
+```
