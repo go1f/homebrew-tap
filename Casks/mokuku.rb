@@ -1,8 +1,8 @@
 cask "mokuku" do
-  version "2.5.3"
-  sha256 "5ea19f85bbe2e9aad7c436561852d7453e9aefa884f86d712fc2a76f7e2ffa6b"
+  version "2.5.5"
+  sha256 "d9ff7b2767b90eb82447dbc3bad2e5414ab5aac198e24adf7faccf28a73cedef"
 
-  url "https://github.com/go1f/mokuku/releases/download/v#{version}/Mokuku-#{version}-macOS-arm64.zip"
+  url "https://github.com/go1f/mokuku/releases/download/v#{version}/Mokuku-#{version}-macOS-arm64.dmg"
   name "Mokuku"
   desc "Hand-drawn macOS desktop companion for posture awareness and task thread recall"
   homepage "https://github.com/go1f/mokuku"
