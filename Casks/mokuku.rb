@@ -1,6 +1,6 @@
 cask "mokuku" do
-  version "2.5.2"
-  sha256 "846bac1dd62a229751fbe4a11de5565fd46c46b010591ac5f3b31a7893a790c0"
+  version "2.5.3"
+  sha256 "5ea19f85bbe2e9aad7c436561852d7453e9aefa884f86d712fc2a76f7e2ffa6b"
 
   url "https://github.com/go1f/mokuku/releases/download/v#{version}/Mokuku-#{version}-macOS-arm64.zip"
   name "Mokuku"
